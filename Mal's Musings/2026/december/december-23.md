@@ -6,7 +6,7 @@ parent: December 2026 Musings
 grand_parent: Mal's 2027 Musings
 ---
 
-## Musing 296
+## Musing 297
 
 
 One of my favorite mangas has been Black Clover. And I am so happy with how Season 2 turned out. 
