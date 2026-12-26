@@ -3,7 +3,7 @@ layout: default
 title: December 24 Musings
 nav_order: 298
 parent: December 2026 Musings
-grand_parent: Mal's 2027 Musings
+grand_parent: Mal's 2026 Musings
 ---
 
 ## Musing 298
